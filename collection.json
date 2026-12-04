@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 2,
+  "bookCount": 35,
+  "books": [
+    {
+      "title": "100 Dangerous Questions: Breaking Free from the Web of Control and Deception",
+      "id": "bk-dd18acafe4c142df",
+      "path": "books/100-dangerous-questions-breaking-free-from-the-web-of-control-and-deception/book.json",
+      "sha256": "9c78d1bb9d36a0dd65d04f284ac9fb47f5fd553443d4d2b945ea604f1434ebb1"
+    },
+    {
+      "title": "A Cheeky Guide to Ancient Greek Philosophy",
+      "id": "bk-1bcfe492ede446ee",
+      "path": "books/a-cheeky-guide-to-ancient-greek-philosophy/book.json",
+      "sha256": "01d8d6715106423ffe37072951bac3dc211085ac3ca8e654d3a7a5de0a3fb1bf"
+    },
+    {
+      "title": "An AI’s Perspective on Kabbalah and Taoism",
+      "id": "bk-26165983a3474aff",
+      "path": "books/an-ais-perspective-on-kabbalah-and-taoism/book.json",
+      "sha256": "835dfcab5840447b838d91eefd217545c7956d4fa134e4f811762dbe58d0ef3c"
+    },
+    {
+      "title": "Anti-Idiocracy",
+      "id": "bk-938145af7220478f",
+      "path": "books/anti-idiocracy/book.json",
+      "sha256": "4de7655151768d4a4f496332fb17b8a8d5b7e984f20b197aaaa9446a5c67662f"
+    },
+    {
+      "title": "Aristotle: The Philosopher Who Shaped Western Thought",
+      "id": "bk-bb78f58540cb4d28",
+      "path": "books/aristotle-the-philosopher-who-shaped-western-thought/book.json",
+      "sha256": "0e021e307adb3b1ff86d55e50cfb15ee6db62176f543cdc2e3076c3d14f9c1bd"
+    },
+    {
+      "title": "Beauty: The Anatomy of Fascination",
+      "id": "bk-cc426ab3c3ed40cc",
+      "path": "books/beauty-the-anatomy-of-fascination/book.json",
+      "sha256": "109c09ec40ea10a863f049cb7acd57b81eb55f5a4c8f66c3c269d9ab84a4f2f2"
+    },
+    {
+      "title": "Before Explanation",
+      "id": "bk-a12d4dc9bd8c42c2",
+      "path": "books/before-explanation/book.json",
+      "sha256": "dde13780df1576aeba9a0a275c68ac765b72467aea61761e407bbd512dfdb4a9"
+    },
+    {
+      "title": "Between Faith and Evidence",
+      "id": "bk-74a8fea2704641d1",
+      "path": "books/between-faith-and-evidence/book.json",
+      "sha256": "36d9aa5772f64f6b233dda42643b186ee0b2e70c738056f934f47002e36841c5"
+    },
+    {
+      "title": "Cones of Meaning",
+      "id": "bk-d24f851643364bce",
+      "path": "books/cones-of-meaning/book.json",
+      "sha256": "b701206a0739169e08d7408ae348b95fb170ae4f64c5b969ce625586b5064553"
+    },
+    {
+      "title": "Ecology of Predation",
+      "id": "bk-f2073b85564748ff",
+      "path": "books/ecology-of-predation/book.json",
+      "sha256": "06a2ced3b58eb24e3c20554af4db7254d826a99400fbdfad4bac14ecab9e470b"
+    },
+    {
+      "title": "Enthusiasm: The Missing Energy of a Successful Civilization",
+      "id": "bk-ca7c2fa6787542c3",
+      "path": "books/enthusiasm-the-missing-energy-of-a-successful-civilization/book.json",
+      "sha256": "447a55955e128fc6073f585b0f303e42011da4d55d96712f823aa03614869509"
+    },
+    {
+      "title": "Exploring Formal Logic: An AI Assisted Educational Journey",
+      "id": "bk-dc5527e5da744e89",
+      "path": "books/exploring-formal-logic-an-ai-assisted-educational-journey/book.json",
+      "sha256": "965512230ff55e644b27f6dca8558ed6b40ff8c66b35720c35b745da0336f701"
+    },
+    {
+      "title": "Holding the Dirty Thing by the Clean Side",
+      "id": "bk-2aee029bf79b4046",
+      "path": "books/holding-the-dirty-thing-by-the-clean-side/book.json",
+      "sha256": "476c3e201d6bc13b71467f317db8ea032956a8b6e5cabf5eb2099b36dd0e26a3"
+    },
+    {
+      "title": "Jesus Streams the Afterlife Debate of the Boozy Philosophers Club",
+      "id": "bk-d49b4c3b5bad41f1",
+      "path": "books/jesus-streams-the-afterlife-debate-of-the-boozy-philosophers-club/book.json",
+      "sha256": "bca0491f713a369e0b19f321adc160a21f615821e3fae93ca561a42b815af5d2"
+    },
+    {
+      "title": "Life Without an Audience",
+      "id": "bk-34e712fdce4b42ff",
+      "path": "books/life-without-an-audience/book.json",
+      "sha256": "95460f3ce7d02203b31538370c7245674add23c0b49edc989dfa0d425ea3d68d"
+    },
+    {
+      "title": "Meaning as a Path",
+      "id": "bk-85adcf86fc264f11",
+      "path": "books/meaning-as-a-path/book.json",
+      "sha256": "71e25cbafe17fea2e175b3df3a738e33a7f18edf359a6d100736582186614575"
+    },
+    {
+      "title": "Memes for 2030",
+      "id": "bk-5068932a647a4c19",
+      "path": "books/memes-for-2030/book.json",
+      "sha256": "c78918bc14f21d7b3a51b10b360098010f02a055e259d9c1b73a8af18259cb7d"
+    },
+    {
+      "title": "Meta-Rational Pragmatics",
+      "id": "bk-440dfae7c4994cdc",
+      "path": "books/meta-rational-pragmatics/book.json",
+      "sha256": "2d3f8ad5cf8b45294e2ca4e2d02c17986651a1d6184ea7a6ba880f84931c5382"
+    },
+    {
+      "title": "Outfinite Mathematics",
+      "id": "bk-9b43c639e0d34a57",
+      "path": "books/outfinite-mathematics/book.json",
+      "sha256": "3c77d07cc222e012859cb8166c5a2ad8ae9f6408e158967b53753b845256b4e0"
+    },
+    {
+      "title": "Outfinitism",
+      "id": "bk-bf2a0af6d5194217",
+      "path": "books/outfinitism/book.json",
+      "sha256": "6eaffac2b0f8236055a35e7307cbd94e7073ece80d8bfc07cd92a1ba55326688"
+    },
+    {
+      "title": "Planetary Sky: Understanding the Colors Above Us",
+      "id": "bk-2c6bb11058a748c7",
+      "path": "books/planetary-sky-understanding-the-colors-above-us/book.json",
+      "sha256": "49d7d6c99ccd798d708a772fa0acb010c9fa3ae0c772964350a8d38ac60ed638"
+    },
+    {
+      "title": "Revocable Nobility",
+      "id": "bk-0e3a8c5e3f754613",
+      "path": "books/revocable-nobility/book.json",
+      "sha256": "a23ca5e767e7932c49c2d674e3c3af56fb90f9f6aed15f61371f4b74ffaacb8c"
+    },
+    {
+      "title": "Salary or Servitude?",
+      "id": "bk-94f896fcbef24beb",
+      "path": "books/salary-or-servitude/book.json",
+      "sha256": "fab1e0285cbe7f2e3f89bbbce2b9f55a47de862d64daafa30c32cfdd90fdd565"
+    },
+    {
+      "title": "The Architecture of Reality",
+      "id": "bk-d036281ee8b448f9",
+      "path": "books/the-architecture-of-reality/book.json",
+      "sha256": "d0c7d5ac827a92429733a081da459cd1e5d922e6796b415bd571e1573f246e0e"
+    },
+    {
+      "title": "The Art of Knowing What Matters",
+      "id": "bk-ecff253b35d44ab2",
+      "path": "books/the-art-of-knowing-what-matters/book.json",
+      "sha256": "2409111f36f1144ad7351a90cba6733673b83c56ba76f375cf1fcd41e6109ffc"
+    },
+    {
+      "title": "The Civilized Mind",
+      "id": "bk-ec8f25f772a146ab",
+      "path": "books/the-civilized-mind/book.json",
+      "sha256": "0c81d822c77f4b1d85abe0e160d97bbb0363a3ad13c6e77d097d1602eb8dedc7"
+    },
+    {
+      "title": "The History and Future of Social Technologies",
+      "id": "bk-2f210e082eb849fd",
+      "path": "books/the-history-and-future-of-social-technologies/book.json",
+      "sha256": "2cd3cc19a7b23ea904d68350025a03d6ae84bc1c6cd739087d04814db011548b"
+    },
+    {
+      "title": "The Necessary Mask",
+      "id": "bk-af045af733b84732",
+      "path": "books/the-necessary-mask/book.json",
+      "sha256": "becde9b740ea8a0f06ab1c246e29394985b28f8ec084f4c6ef1efba51e2e36d8"
+    },
+    {
+      "title": "The Schizoid and the Oracle",
+      "id": "bk-98d919cb316a42b0",
+      "path": "books/the-schizoid-and-the-oracle/book.json",
+      "sha256": "e7cdff19fab3c609ddbd4c4af77be2cea9c5549cd681005e58110b562ee70972"
+    },
+    {
+      "title": "The Ultimate Sense of Life",
+      "id": "bk-7fd1f67f3ae14360",
+      "path": "books/the-ultimate-sense-of-life/book.json",
+      "sha256": "8d98c312e549f1b20f1a633fca22ee96bad41d4f926b469ea5420573008ea4bd"
+    },
+    {
+      "title": "The Unfinished World",
+      "id": "bk-525b4f0a08874dcd",
+      "path": "books/the-unfinished-world/book.json",
+      "sha256": "d32e2bd997d757236fab3d34323aab222127dfa7ed993a7383cab19549aa4949"
+    },
+    {
+      "title": "The World Does Not Read Equations",
+      "id": "bk-b592d0f6a3ee4ea9",
+      "path": "books/the-world-does-not-read-equations/book.json",
+      "sha256": "baa2d4adb46706a24ba44db16536d79e8c039808f6b0b8918fd9f79556335d34"
+    },
+    {
+      "title": "Wendigo",
+      "id": "bk-77cfd00121094963",
+      "path": "books/wendigo/book.json",
+      "sha256": "e39e0143a4ef958f3e7f3244e0d7e4b933a18ab1d3caa8758b8afc18de862cee"
+    },
+    {
+      "title": "What We Still Have to Solve",
+      "id": "bk-d5c54cbc99d94f32",
+      "path": "books/what-we-still-have-to-solve/book.json",
+      "sha256": "eb1ac939c268517eb47d3478f744b02a4d41b4943746ae8b08fd7431382a3559"
+    },
+    {
+      "title": "Why the World Won’t End",
+      "id": "bk-ff9096f15b1b4a14",
+      "path": "books/why-the-world-wont-end/book.json",
+      "sha256": "df26a91d2b3c2111efd1b5c7202345756f398c6acc61a6109b612218cbff08bb"
+    }
+  ]
+}
